@@ -9,13 +9,28 @@
       "orientation": "left",
       "orientationSource": "https://es.wikipedia.org/wiki/Adelante_Andaluc%C3%ADa_(partido_pol%C3%ADtico)",
       "website": "https://adelanteandalucia.org/",
+      "verified": "2026-11-24"
+    },
+    {
+      "id": "es-an-adelante-andalucia-guerrilla-andalucista",
+      "name": "Guerrilla Andalucista",
+      "region": "ES-AN",
+      "englishName": "Andalusian Guerrilla (unofficial Adelante Andalucía channel)",
+      "translations": {
+        "es": "Guerrilla Andalucista (canal no oficial de Adelante Andalucía)",
+        "pt": "Guerrilha Andalucista (canal não oficial do Adelante Andalucía)",
+        "it": "Guerriglia andalucista (canale non ufficiale di Adelante Andalucía)",
+        "fr": "Guérilla andalouciste (chaîne non officielle d'Adelante Andalucía)"
+      },
+      "parentId": "es-an-adelante-andalucia",
       "channel": {
         "kind": "channel",
         "url": "https://www.whatsapp.com/channel/0029VaSwwDB5a23uHLiaYG2G",
         "id": "0029VaSwwDB5a23uHLiaYG2G",
-        "added": "2026-10-22"
+        "added": "2026-10-22",
+        "unofficial": true
       },
-      "verified": "2026-11-17"
+      "verified": "2026-11-24"
     },
     {
       "id": "es-an-rincon-de-la-victoria-iu-rincon-de-la-victoria",
